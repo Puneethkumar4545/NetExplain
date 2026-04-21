@@ -1,2 +1,3 @@
-# NetExplain
-AI-powered network log analyzer that translates complex logs into simple insights and solutions
+# Welcome to your Lovable project
+
+TODO: Document your project here
